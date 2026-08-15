@@ -1,0 +1,3 @@
+DASHBOARD_PASSWORD=change-this-password
+DASHBOARD_SECRET=change-this-long-random-secret
+INGEST_SECRET=change-this-long-random-ingest-secret

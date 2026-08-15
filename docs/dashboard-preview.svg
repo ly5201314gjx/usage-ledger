@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660">
+  <rect width="1200" height="660" fill="#f4f1e9"/>
+  <rect x="46" y="34" width="1108" height="592" rx="12" fill="#fffdf7" stroke="#dddcd2"/>
+  <path d="M46 102h1108" stroke="#183b32"/>
+  <circle cx="79" cy="68" r="15" fill="#183b32"/><circle cx="88" cy="78" r="4" fill="#d8e66c"/>
+  <text x="108" y="75" fill="#183b32" font-family="Georgia" font-size="23" font-weight="600">Usage Ledger</text>
+  <text x="80" y="153" fill="#7b8279" font-family="monospace" font-size="11">PASEO CONSUMPTION MONITOR</text>
+  <text x="80" y="200" fill="#183b32" font-family="Georgia" font-size="51" font-weight="600">用量，变得可读。</text>
+  <rect x="80" y="236" width="1040" height="54" rx="5" fill="#e9e8df"/>
+  <rect x="88" y="244" width="330" height="38" rx="4" fill="#fffdf7"/><rect x="426" y="244" width="220" height="38" rx="4" fill="#fffdf7"/><rect x="654" y="244" width="220" height="38" rx="4" fill="#fffdf7"/><rect x="882" y="244" width="230" height="38" rx="4" fill="#183b32"/>
+  <rect x="80" y="312" width="507" height="123" rx="6" fill="#183b32"/><rect x="597" y="312" width="256" height="123" rx="6" fill="#fffdf7" stroke="#dddcd2"/><rect x="863" y="312" width="257" height="123" rx="6" fill="#fffdf7" stroke="#dddcd2"/>
+  <text x="105" y="346" fill="#d8e66c" font-family="monospace" font-size="11">筛选范围总用量</text><text x="105" y="395" fill="white" font-family="Georgia" font-size="42">2.84M</text>
+  <text x="623" y="346" fill="#7b8279" font-family="monospace" font-size="11">输入 TOKEN</text><text x="623" y="395" fill="#183b32" font-family="Georgia" font-size="38">1.92M</text>
+  <text x="889" y="346" fill="#7b8279" font-family="monospace" font-size="11">输出 TOKEN</text><text x="889" y="395" fill="#183b32" font-family="Georgia" font-size="38">920K</text>
+  <rect x="80" y="458" width="773" height="136" rx="6" fill="#fffdf7" stroke="#dddcd2"/><rect x="863" y="458" width="257" height="136" rx="6" fill="#fffdf7" stroke="#dddcd2"/>
+  <path d="M110 566V510h20v56h19v-78h20v78h19v-32h20v32h19v-94h20v94h19v-55h20v55h19v-68h20v68h19v-43h20v43h19v-80h20v80h19v-24h20v24h19v-62h20v62h19v-47h20v47h19v-75h20v75h19v-35h20v35h19v-58h20v58h19v-83h20v83" fill="#75b4c9"/>
+  <text x="105" y="487" fill="#183b32" font-family="Georgia" font-size="22" font-weight="600">使用趋势</text><text x="888" y="487" fill="#183b32" font-family="Georgia" font-size="22" font-weight="600">模型占比</text>
+</svg>
