@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310">
+  <rect width="1200" height="310" rx="22" fill="#183b32"/>
+  <text x="58" y="58" fill="#f4f1e9" font-family="Georgia" font-size="28" font-weight="600">不喧哗的界面，也可以很有力量</text>
+  <text x="58" y="88" fill="#a9b2a5" font-family="monospace" font-size="12">CALM TYPE · PAPER SURFACES · PRECISE NUMBERS</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="58" y="132" width="170" height="112" rx="10" fill="#f4f1e9"/><text x="82" y="169" fill="#7b8279" font-size="11">SURFACE</text><text x="82" y="207" fill="#183b32" font-family="Georgia" font-size="27">Paper</text>
+    <rect x="258" y="132" width="170" height="112" rx="10" fill="#d8e66c"/><text x="282" y="169" fill="#6d7541" font-size="11">ACCENT</text><text x="282" y="207" fill="#183b32" font-family="Georgia" font-size="27">Signal</text>
+    <rect x="458" y="132" width="170" height="112" rx="10" fill="#75b4c9"/><text x="482" y="169" fill="#315b68" font-size="11">DATA</text><text x="482" y="207" fill="#183b32" font-family="Georgia" font-size="27">Flow</text>
+    <rect x="658" y="132" width="170" height="112" rx="10" fill="#e18b70"/><text x="682" y="169" fill="#764637" font-size="11">EVENT</text><text x="682" y="207" fill="#183b32" font-family="Georgia" font-size="27">Pulse</text>
+    <rect x="858" y="132" width="282" height="112" rx="10" fill="#fffdf7"/><text x="886" y="169" fill="#7b8279" font-size="11">TYPE SCALE</text><text x="886" y="207" fill="#183b32" font-family="Georgia" font-size="27">Human + precise</text>
+  </g>
+</svg>
