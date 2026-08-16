@@ -2,15 +2,11 @@
   "name": "usage-ledger",
   "version": "0.1.0",
   "private": false,
-  "description": "A precise token usage ledger for Paseo and OpenCode, powered by Cloudflare Workers and D1.",
+  "description": "A precise local token usage ledger for Paseo and OpenCode, powered by SQLite and SSE.",
   "type": "module",
   "scripts": {
-    "check": "node --check src/index.js && node --check watcher/paseo-token-watcher.mjs",
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
-  },
-  "devDependencies": {
-    "wrangler": "^4.123.0"
+    "check": "node --check relay/relay.mjs && node --check watcher/paseo-token-watcher.mjs",
+    "relay": "node relay/relay.mjs"
   },
   "license": "MIT"
 }

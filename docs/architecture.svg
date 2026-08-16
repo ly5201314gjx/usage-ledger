@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370">
   <rect width="1200" height="370" rx="22" fill="#f4f1e9"/>
-  <text x="60" y="58" fill="#183b32" font-family="Georgia" font-size="30" font-weight="600">从响应，到可读的记录</text>
+  <text x="60" y="58" fill="#183b32" font-family="Georgia" font-size="30" font-weight="600">从响应，到可读的本机记录</text>
   <text x="60" y="88" fill="#7b8279" font-family="monospace" font-size="12">A SMALL, PRIVATE, EVENT-BASED TOKEN LEDGER</text>
   <g font-family="Arial, sans-serif">
     <rect x="60" y="142" width="210" height="132" rx="12" fill="#fffdf7" stroke="#dddcd2"/>
@@ -9,7 +9,7 @@
     <rect x="350" y="142" width="210" height="132" rx="12" fill="#183b32"/>
     <text x="380" y="184" fill="#d8e66c" font-size="18" font-weight="700">Watcher</text><text x="380" y="222" fill="#f4f1e9" font-size="12">message ID 去重</text><text x="380" y="244" fill="#f4f1e9" font-size="12">只发送 Token 元数据</text>
     <rect x="640" y="142" width="210" height="132" rx="12" fill="#fffdf7" stroke="#dddcd2"/>
-    <text x="670" y="184" fill="#183b32" font-size="18" font-weight="700">Worker</text><text x="670" y="222" fill="#7b8279" font-size="12">密码鉴权</text><text x="670" y="244" fill="#7b8279" font-size="12">校验与写入</text>
+    <text x="670" y="184" fill="#183b32" font-size="18" font-weight="700">SQLite</text><text x="670" y="222" fill="#7b8279" font-size="12">本机持久化</text><text x="670" y="244" fill="#7b8279" font-size="12">消息 ID 去重</text>
     <rect x="930" y="142" width="210" height="132" rx="12" fill="#d8e66c"/>
     <text x="960" y="184" fill="#183b32" font-size="18" font-weight="700">Ledger PWA</text><text x="960" y="222" fill="#183b32" font-size="12">日 / 小时 / 模型</text><text x="960" y="244" fill="#183b32" font-size="12">明细账本</text>
   </g>

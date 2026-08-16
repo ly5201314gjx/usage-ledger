@@ -1,8 +1,0 @@
-name = "usage-ledger"
-main = "src/index.js"
-compatibility_date = "2026-08-15"
-
-[[d1_databases]]
-binding = "DB"
-database_name = "usage-ledger"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
